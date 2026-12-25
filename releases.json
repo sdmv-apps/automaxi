@@ -1,0 +1,50 @@
+[
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/sdmv-apps/automaxi/releases/download/v0.3.0/AutoMaxi-v0.3.0.apk",
+        "download_count": 4631,
+        "name": "AutoMaxi-v0.3.0.apk"
+      }
+    ],
+    "draft": false,
+    "prerelease": false,
+    "tag_name": "v0.3.0"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/sdmv-apps/automaxi/releases/download/v0.2.1/AutoMaxi-v0.2.1.apk",
+        "download_count": 2219,
+        "name": "AutoMaxi-v0.2.1.apk"
+      }
+    ],
+    "draft": false,
+    "prerelease": false,
+    "tag_name": "v0.2.1"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/sdmv-apps/automaxi/releases/download/v0.2.0/AutoMaxi-v0.2.0.apk",
+        "download_count": 1639,
+        "name": "AutoMaxi-v0.2.0.apk"
+      }
+    ],
+    "draft": false,
+    "prerelease": false,
+    "tag_name": "v0.2.0"
+  },
+  {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/sdmv-apps/automaxi/releases/download/v0.1.0/AutoMaxi-v0.1.0.apk",
+        "download_count": 8,
+        "name": "AutoMaxi-v0.1.0.apk"
+      }
+    ],
+    "draft": false,
+    "prerelease": false,
+    "tag_name": "v0.1.0"
+  }
+]
